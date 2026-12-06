@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it and link to the study page."
+type: dataset
+title: "Shopify blog study 2026: dead and sold-out product links in 136 store blogs"
+abstract: "Per-store data from a check of 136 Shopify store blogs in 14 niches on 3 December 2026: blogging frequency, product links in the 10 newest posts checked for 404, sold-out and redirects, and basic SEO checks. Store names removed."
+authors:
+  - given-names: Juri
+    family-names: Allikvee
+    affiliation: Vibrant Media
+  - name: Vibrant Media
+    website: "https://www.vibrantmedia.com"
+date-released: 2026-12-05
+license: CC-BY-4.0
+url: "https://www.vibrantmedia.com/blog/shopify-blog-study/"
+repository-code: "https://github.com/JuriAllikvee/shopify-blog-study-2026"
+keywords:
+  - shopify
+  - ecommerce
+  - seo
+  - blogging
+  - broken links
+  - dataset
