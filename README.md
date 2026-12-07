@@ -1,5 +1,7 @@
 # Shopify blog study 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919384.svg)](https://doi.org/10.5281/zenodo.24919384)
+
 ![136 Shopify store blogs, checked one by one](chart.png)
 
 In early December 2026 I checked the blogs of 136 Shopify stores. Mostly I wanted to know one thing: when a store writes a post and links to a product, does that product still exist a few months later?
@@ -52,6 +54,8 @@ Store names are left out on purpose. The point is the pattern, not calling anyon
 ## Using it
 
 Data is CC BY 4.0. Use it however you like, just link back to the [study page](https://www.vibrantmedia.com/blog/shopify-blog-study/) as the source ("Shopify blog study, Vibrant Media, December 2026").
+
+For a paper or a report, you can cite the archived copy on Zenodo instead: https://doi.org/10.5281/zenodo.24919384 (this DOI always points to the latest version).
 
 If you spot something off in the data or want to ask about the method: hello@vibrantmedia.com
 
